@@ -1,0 +1,18 @@
+# ============================================================
+#  RangosPlus - configuracion
+#  Colores: &a &c ... y hexadecimales con &#RRGGBB. Tambien &l &o &n etc.
+#  Placeholders: {prefix} {suffix} {name} {displayname} {rank}
+#  {message} solo existe en el formato del chat.
+# ============================================================
+
+format:
+  chat: "{prefix}{name}{suffix}&8 » {message}"
+  tablist: "{prefix}{name}{suffix}"
+
+# Muestra el prefijo/sufijo sobre la cabeza y ordena la lista TAB por peso (mayor arriba)
+nametag: true
+tablist: true
+chat: true
+
+# Segundos entre comprobaciones de rangos temporales caducados
+expiry-check-seconds: 30

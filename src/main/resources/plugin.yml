@@ -1,0 +1,17 @@
+name: RangosPlus
+version: '${project.version}'
+main: com.rangosplus.RangosPlugin
+api-version: '1.21'
+description: Rangos personalizables con permisos, colores, prefijos y chat.
+commands:
+  rank:
+    description: Gestiona los rangos del servidor
+    usage: /rank help
+    aliases: [rango, rangos, rk]
+permissions:
+  rangos.admin:
+    description: Permite usar /rank
+    default: op
+  rangos.chat.color:
+    description: Permite usar codigos de color (&a, &#ff8800) en el chat
+    default: op
